@@ -1,0 +1,17 @@
+.p1 {
+    text-align: center;
+    text-decoration: underline;
+    text-transform: uppercase;
+    text-shadow: 7px 8px 3px rebeccapurple;
+    color: #b95b5b;
+    width: 40px;
+}
+
+.p2 {
+    text-align: left;
+    text-decoration: line-through red;
+    text-transform: capitalize;
+    text-shadow: 2px 3px 6px blue;
+    color: rgb(red, green, blue);
+    width: 20px;
+}

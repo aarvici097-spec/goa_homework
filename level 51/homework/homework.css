@@ -1,0 +1,81 @@
+body {
+    background-color: #f4f1ed;
+    color: #333333;
+}
+
+h1 {
+    text-align: center;
+    text-transform: uppercase;
+    text-shadow: 3px 3px 4px #999999;
+    color: #263238;
+}
+
+.menu {
+    width: 100%;
+    text-align: center;
+}
+
+.menu a {
+    color: #6d4c41;
+    text-decoration: none;
+}
+
+.welcome {
+    width: 80%;
+    text-align: center;
+}
+
+.welcome h2 {
+    color: #5d4037;
+    text-transform: capitalize;
+    text-shadow: 2px 2px 3px #bdbdbd;
+}
+
+.welcome p {
+    color: rgb(80, 80, 80);
+}
+
+h2 {
+    text-align: center;
+    color: #37474f;
+    text-transform: uppercase;
+}
+
+.cards {
+    width: 90%;
+    text-align: center;
+}
+
+.card {
+    width: 28%;
+    text-align: center;
+}
+
+.card h3 {
+    color: rgb(117, 78, 50);
+    text-transform: uppercase;
+    text-shadow: 1px 1px 2px #cccccc;
+}
+
+.card p {
+    color: #555555;
+}
+
+.project {
+    width: 80%;
+    text-align: center;
+}
+
+.project h2 {
+    color: #4e342e;
+}
+
+.project h3 {
+    color: rgb(190, 90, 30);
+    text-shadow: 1px 1px 2px #aaaaaa;
+}
+
+.contact {
+    width: 100%;
+    text-align: center;
+}
