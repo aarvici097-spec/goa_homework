@@ -1,0 +1,21 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: blanchedalmond;
+}
+
+ul {
+    list-style-type: disc;
+}
+ol {
+    list-style-type: decimal;
+}
+
+.d1 {
+    background-color: rgb(245, 200, 146);
+}
+
+td, th {
+    border: 1px solid black;
+    text-align: center;
+    width: 200px;
+}

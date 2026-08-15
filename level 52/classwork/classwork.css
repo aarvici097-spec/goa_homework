@@ -1,0 +1,55 @@
+body {
+    background-color: bisque;
+    font-family: monospace;
+}
+
+.nav_bar {
+    text-align: end;
+    font-size: 20px;
+    background-color: rgb(237, 198, 146);
+}
+
+.nav_b:hover {
+    text-decoration: underline rgb(255, 89, 0);
+}
+
+.imgg:hover {
+    width: 500px;
+}
+
+hr {
+    color: black;
+    width: 95%;
+}
+
+.d2 {
+    width: 9%;
+    text-align: center;
+}
+
+#game {
+    width: 14%;
+    text-align: center;
+}
+
+rem {
+    font-size: 18px;
+}
+
+.nested_div {
+    width: 40%;
+}
+
+.nested3 {
+    width: 40%;
+}
+
+.ddd {
+    width: 17%;
+    text-align: center;
+}
+
+.nested4 {
+    width: 23%;
+    text-align: center;
+}
