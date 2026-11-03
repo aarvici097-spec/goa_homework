@@ -1,0 +1,35 @@
+div {
+    width: 150px;
+    height: 150px;
+    background-color: red;
+}
+
+.d1 {
+    position: absolute;
+    top: 50px;
+    left: 60px;
+}
+
+.dd1 {
+    position: relative;
+    top: 50px;
+}
+
+.d2 {
+    position: relative;
+    top: 20px;
+    left: 300px;
+}
+
+.d3 {
+    position: fixed;
+}
+
+.imgbox {
+    width: 400px;
+    height: 400px;
+    background-image: url(./download\ \(4\).jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* background-position: center; */
+}

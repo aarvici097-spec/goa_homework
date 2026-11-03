@@ -1,0 +1,364 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+#nav_div {
+    width: 300px;
+    height: 50px;
+    background-color: rgba(35, 55, 42, 0.75);
+    backdrop-filter: blur(10px);
+    border-radius: 200px;
+    position: fixed;
+    left: 600px;
+    top: 10px;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#nav {
+    display: flex;
+    gap: 20px;
+}
+
+.nav_a {
+    text-decoration: none;
+    color: white;
+    font-weight: 200;
+    transition: 0.2s;
+}
+
+.nav_a:hover {
+    scale: 1.1;
+}
+
+.nav_a:active {
+    scale: 0.90;
+}
+
+
+/* HOME */
+
+.intro {
+    margin: 0;
+    width: 100%;
+    height: 700px;
+    background-image: url(https://static.vecteezy.com/system/resources/previews/014/302/734/non_2x/luxury-abstract-banner-template-with-gold-blended-waves-on-black-background-with-copy-space-for-text-shiny-dynamic-light-stripes-futuristic-twisted-lines-design-in-dark-background-wallpaper-website-vector.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.intro h1 {
+    position: absolute;
+    left: 400px;
+    top: 250px;
+    color: white;
+    font-size: 40px;
+    font-weight: 400;
+    text-shadow: 0 2px 1px black;
+}
+
+.intro #p1 {
+    position: absolute;
+    left: 470px;
+    top: 320px;
+    color: white;
+    font-size: 24px;
+    text-shadow: 0 2px 1px black;
+}
+
+.intro #p2 {
+    position: absolute;
+    left: 420px;
+    top: 350px;
+    color: white;
+    font-size: 28px;
+    text-shadow: 0 2px 1px black;
+}
+
+.image {
+    width: 600px;
+    height: 450px;
+    border-radius: 18px;
+    overflow: hidden;
+    position: absolute;
+    left: 800px;
+    top: 120px;
+}
+
+.image img {
+    transition: 0.3s;
+}
+
+.image img:hover {
+    scale: 1.07;
+}
+
+
+/* INTRO SECTIONS */
+
+.small_intro,
+.shirt_intro {
+    margin: 0;
+    width: 100%;
+    height: 600px;
+    background-color: black;
+    position: relative;
+}
+
+.small_intro .h1,
+.shirt_intro .h1 {
+    margin: 0;
+    position: absolute;
+    top: 200px;
+    left: 300px;
+    color: white;
+}
+
+.small_intro .h2,
+.shirt_intro .h2 {
+    margin: 0;
+    position: absolute;
+    top: 270px;
+    left: 350px;
+    color: white;
+}
+
+.small_intro button,
+.shirt_intro button {
+    border-radius: 100px;
+    padding: 10px;
+    border: 1px gray solid;
+    transition: 0.3s;
+    position: absolute;
+    left: 400px;
+    top: 350px;
+}
+
+.small_intro button:hover,
+.shirt_intro button:hover {
+    scale: 0.90;
+}
+
+.small_intro button a,
+.shirt_intro button a {
+    text-decoration: none;
+    color: black;
+    transition: 0.3s;
+}
+
+.small_intro button a:hover,
+.shirt_intro button a:hover {
+    color: gray;
+}
+
+
+/* TROUSERS / SHIRTS */
+
+.main {
+    width: 100%;
+    height: 1600px;
+}
+
+.jeans {
+    height: 1000px;
+}
+
+#s1 {
+    margin-top: 30px;
+    margin-left: 100px;
+}
+
+.jeans .card {
+    position: relative;
+    top: 100px;
+}
+
+.card {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 130px;
+}
+
+.card_img {
+    width: 200px;
+    height: 300px;
+    overflow: hidden;
+}
+
+.card_img img {
+    transition: 0.3s;
+}
+
+.card_img img:hover {
+    scale: 1.07;
+}
+
+
+/* CARDS */
+
+.cards {
+    width: 200px;
+    height: 550px;
+    background-color: black;
+    color: white;
+}
+
+.cards h4 {
+    font-weight: 500;
+    text-align: center;
+    font-size: 20px;
+    margin: 0;
+}
+
+.cards .p1 {
+    text-align: center;
+    color: green;
+    margin-top: 0;
+}
+
+#no {
+    color: red;
+}
+
+.cards .p2 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.cards .p3 {
+    margin-left: 10px;
+    margin-bottom: 5px;
+}
+
+.cards .p4 {
+    margin-top: 0;
+    margin-left: 10px;
+}
+
+.cards .button {
+    padding: 10px;
+    width: 100px;
+    border-radius: 100px;
+    border: none;
+    position: relative;
+    left: 50px;
+    margin-top: 30px;
+    transition: 0.3s;
+}
+
+.cards button:hover {
+    background-color: rgb(206, 205, 205);
+}
+
+
+
+.main_c {
+    width: 100%;
+    height: 500px;
+    background-color: #000000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.inf {
+    display: flex;
+    /* width: 50%; */
+}
+
+.cardd a {
+    text-decoration: none;
+    color: white;
+    font-weight: 300;
+    font-size: 14px;
+}
+
+.cardd a:hover {
+    text-decoration: underline white;
+}
+
+.cardd h4 {
+    color: white;
+    font-weight: 900;
+    font-size: 18px;
+}
+
+.cardd {
+    width: 300px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    position: relative;
+    left: 50px;
+    top: 70px;
+}
+
+#form {
+    width: 500px;
+    height: 350px;
+    background-color: #EEEEEE;
+    border-radius: 10px;
+    margin-right: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+input {
+    border: none;
+    border-bottom: 1px solid black;
+    background-color: #EEEEEE;
+    padding: 5px;
+    transition: 0.5s;
+}
+
+input::placeholder {
+    transition: 0.5s;
+}
+
+input:hover::placeholder {
+    transform: translateY(-4px);
+}
+
+input:focus {
+    outline: none;
+}
+
+#form_div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+#form button {
+    padding: 8px;
+    width: 130px;
+    border-radius: 100px;
+    border: none;
+    background-color: #000000;
+    color: white;
+    transition: 0.4s;
+}
+
+#form button:hover {
+    transform: translateY(-10px);
+}
+
+#form h1 {
+    position: relative;
+    right: 30px;
+}

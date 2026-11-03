@@ -1,0 +1,138 @@
+body {
+    margin: 0;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    color: #F2EFE7;
+}
+
+.nav-a {
+    text-decoration: none;
+    color: #F2EFE7;
+    position: relative;
+    left: 1560px;
+    bottom: 45px;
+    font-size: 23px;
+}
+
+.nav-a:hover {
+    color: #C8DFDB;
+    text-decoration: underline cornflowerblue;
+}
+
+#nav-img {
+    border: 1px solid black;
+    border-radius: 500px;
+}
+
+#main-nav-div {
+    width: 100%;
+    height: 100px;
+    background-color: #3368A0;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+#image-nav {
+    position: relative;
+    top: 7px;
+    left: 10px;
+}
+
+#header-h1 {
+    margin-left: 30px;
+    position: relative;
+    top: 30px;
+}
+
+#info_div {
+    width: 100%;
+    height: 700px;
+    background-image: url("https://www.creativefabrica.com/wp-content/uploads/2021/10/29/Simple-Background-Design-Graphics-19387159-1.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    bottom: 30px;
+}
+
+#AI {
+    font-size: 40px;
+    position: absolute;
+    left: 350px;
+    top: 200px;
+}
+
+#ai-button {
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 18px;
+    background-color: #44A1A4;
+    border: none;
+    position: absolute;
+    left: 360px;
+    top: 340px;
+}
+
+#ai-button:hover {
+    background-color: #325E6A;
+}
+
+#ai-image {
+    position: absolute;
+    left: 1350px;
+    top: 150px;
+}
+
+#top {
+    font-size: 40px;
+}
+
+.center {
+    text-align: center;
+    color: black;
+    margin: 0px;
+}
+
+#books {
+    display: flex;
+    margin-left: 570px;
+    gap: 100px;
+    margin-top: 150px;
+}
+
+.hrs {
+    width: 90%;
+    color: black;
+}
+
+.p-color {
+    color: black;
+    font-weight: 700;
+}
+
+#pp {
+    font-size: 55px;
+}
+
+#pp2 {
+    font-size: 40px;
+    font-weight: 500;
+    color: black;
+}
+
+#sct2-div {
+    margin-left: 100px;
+}
+
+.foot {
+    width: 100%;
+    height: 150px;
+    background-color: #3e8ba0;
+}
+
+.footer-p {
+    font-size: 16px;
+    color: black;
+    margin-left: 70px;
+    position: relative;
+    top: 35px;
+}

@@ -1,0 +1,286 @@
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f0e8;
+    color: #26352a;
+}
+
+.navbar {
+    width: 300px;
+    height: 50px;
+    background-color: rgba(35, 55, 42, 0.75);
+    backdrop-filter: blur(10px);
+    border-radius: 200px;
+    position: fixed;
+    left: 600px;
+    top: 10px;
+    z-index: 10;
+}
+
+#nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    position: absolute;
+    top: 15px;
+    left: 50px;
+    text-align: center;
+}
+
+#nav a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+#nav a:hover {
+    scale: 1.15;
+    color: #c8dfc0;
+}
+
+.image {
+    width: 100%;
+    height: 900px;
+    background-image: url(https://images.bubbleup.com/width1920/quality35/mville2017/1-brand/1-margaritaville.com/gallery-media/220803-compasshotel-medford-pool-73868-1677873697.jpg);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.image h1 {
+    position: absolute;
+    top: 280px;
+    left: 300px;
+    font-size: 50px;
+    color: white;
+    text-shadow: 2px 2px 8px black;
+}
+
+#out {
+    animation: move 3s ease-in-out;
+}
+
+@keyframes move {
+
+    0% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(30px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+
+}
+
+.explore {
+    position: absolute;
+    top: 580px;
+    left: 300px;
+    padding: 12px 25px;
+    background-color: #304d38;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.explore:hover {
+    background-color: #52745a;
+    scale: 1.05;
+}
+
+.inf {
+    width: 100%;
+    height: 500px;
+    background-color: #f4f0e8;
+    position: relative;
+}
+
+.inf h1 {
+    position: absolute;
+    left: 300px;
+    top: 150px;
+    font-size: 38px;
+    color: #304d38;
+}
+
+.inf p {
+    position: absolute;
+    left: 300px;
+    top: 270px;
+    font-size: 18px;
+    color: #66736a;
+}
+
+hr {
+    width: 70%;
+    border: none;
+    border-top: 1px solid #a9b6a7;
+}
+
+.main_inf {
+    padding-top: 50px;
+    padding-bottom: 90px;
+}
+
+.main_inf h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #304d38;
+    margin-bottom: 40px;
+}
+
+.card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+}
+
+.cards {
+    width: 300px;
+    height: 430px;
+    background-color: #dce6d6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 18px;
+    box-shadow: 1px 0 0 1px #304d38;
+    transition: 0.3s;
+}
+
+.cards:hover {
+    transform: translateY(-7px);
+}
+
+.cover {
+    margin-top: 10px;
+    width: 270px;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+#img {
+    width: 270px;
+    height: 200px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+#img:hover {
+    scale: 1.07;
+}
+
+.cards h4 {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: #304d38;
+}
+
+.cards h5 {
+    margin: 5px;
+    font-size: 17px;
+    color: #26352a;
+}
+
+.cards p {
+    position: relative;
+    right: 85px;
+    margin: 5px;
+    color: #56635a;
+}
+
+.about {
+    width: 100%;
+    height: 450px;
+    background-color: #e7ece3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+}
+
+.about_text {
+    width: 400px;
+}
+
+.about_text h1 {
+    color: #304d38;
+    font-size: 35px;
+}
+
+.about_text p {
+    color: #56635a;
+    font-size: 17px;
+    line-height: 1.6;
+}
+.about_image {
+    width: 400px;
+    height: 280px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.about_image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.about_image img:hover {
+    scale: 1.05;
+}
+
+.contact {
+    width: 100%;
+    height: 330px;
+    background-color: #dce6d6;
+    text-align: center;
+    padding-top: 70px;
+    box-sizing: border-box;
+}
+
+.contact h1 {
+    color: #304d38;
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+
+.contact_info {
+    color: #4f5e52;
+    font-size: 17px;
+}
+
+.contact_info p {
+    margin: 15px;
+}
+
+footer {
+    width: 100%;
+    height: 170px;
+    background-color: #202b23;
+    color: white;
+    text-align: center;
+    padding-top: 30px;
+    box-sizing: border-box;
+}
+
+.footer_content h2 {
+    margin: 0 0 10px;
+    font-size: 24px;
+}
+.footer_content p {
+    color: #b8c4ba;
+    margin: 8px;
+}

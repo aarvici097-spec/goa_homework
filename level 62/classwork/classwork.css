@@ -1,0 +1,247 @@
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 0;
+    
+}
+
+.nav_div {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(132, 177, 216);
+}
+
+.nav {
+    display: flex;
+    gap: 20px;
+    font-size: 17px;
+}
+
+.nav_a {
+    text-decoration: none;
+    color: black;
+}
+
+.nav_a:hover {
+    text-decoration: underline orange;
+}
+
+.header_info img {
+    width: 100%;
+    height: 800px;
+}
+
+.header_info h1 {
+    position: relative;
+    bottom: 680px;
+    text-align: center;
+    color: white;
+    font-size: 40px;
+}
+/* ------------------------------- */
+/* main */
+
+.ball {
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    background-color: #325E6A;
+    position: relative;
+    left: 100px;
+    top: 90px;
+    animation: b1 10s infinite;
+}
+
+.ball2 {
+    width: 30px;
+    height: 30px;
+    border-radius: 100%;
+    background-color: #325E6A;
+    position: relative;
+    left: 140px;
+    top: 130px;
+    animation: b2 7s infinite;
+}
+
+.ball3 {
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    background-color: #325E6A;
+    position: relative;
+    left: 1340px;
+    top: 580px;
+    animation: b3 7s infinite;
+}
+
+.ball4 {
+    width: 30px;
+    height: 30px;
+    border-radius: 100%;
+    background-color: #325E6A;
+    position: relative;
+    left: 1320px;
+    top: 490px;
+    animation: b4 10s infinite;
+}
+
+@keyframes b1 {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(40px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes b2 {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(20px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes b3 {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-40px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes b4 {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+
+.cards {
+    width: 220px;
+    height: 370px;
+    background-color: #224248;
+    color: white;
+    border-radius: 24px;
+}
+
+.cards img {
+    width: 220px;
+    height: 260px;
+    border-radius: 24px 24px 0 0;
+}
+
+.cards #center {
+    text-align: center;
+    font-weight: 800;
+}
+
+#main_div {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+}
+
+.h1 {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    bottom: 100px;
+}
+/* ------------------------------------- */
+/* contact */
+
+.for_image {
+    width: 100%;
+    height: 700px;
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/070/373/230/small_2x/sunlit-home-with-green-garden-outdoor-tranquility-free-photo.jpg);
+    background-position: center;
+}
+
+.for_image .build_div {
+    position: relative;
+    top: 120px;
+}
+
+
+#contact_div {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+
+}
+
+.build_div {
+    width: 400px;
+    height: 470px;
+    background-color: #325E6A;
+    color: white;
+    border-radius: 24px;
+}
+
+input {
+    background-color: #325E6A;
+    border: none;
+    border-bottom: 1px solid black;
+}
+
+input:focus {
+    outline: none;
+}
+
+label {
+    color: #325E6A;
+}
+
+.build_div button{
+    padding: 8px;
+    width: 90px;
+    border: none;
+    border-radius: 20px;
+    background-color: #224248;
+}
+
+.build_div button:hover {
+    background-color: #20363a;
+}
+
+button a {
+    text-decoration: none;
+    color: white;
+}
+
+.build_div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
